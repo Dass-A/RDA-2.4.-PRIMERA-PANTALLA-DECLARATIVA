@@ -54,5 +54,16 @@ fun LoginScreen(modifier: Modifier = Modifier) {
             color = color,
             style = MaterialTheme.typography.bodyMedium
         )
+
+        // 4. Reto: Boton que se habilita cuando se haya cumplido el minimo de caracteres (5)
+        val bValid = username.length >= 5
+        Button(
+            onClick = {
+            },
+            enabled = bValid,
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Text("Registrar")
+        }
     }
 }
